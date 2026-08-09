@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Block Bloom</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@700;800;900&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <header class="topbar">
+        <div class="brand"><span class="brand-mark">✦</span> BLOCK BLOOM</div>
+        <button id="new-game" class="icon-button" aria-label="Start a new game">↻</button>
+      </header>
+
+      <section class="score-panel" aria-label="Score">
+        <div><p>SCORE</p><strong id="score">0</strong></div>
+        <div class="best"><p>BEST</p><strong id="best-score">0</strong></div>
+      </section>
+
+      <section class="board-wrap">
+        <div id="board" class="board" aria-label="9 by 9 game board" role="grid"></div>
+        <div id="burst-layer" class="burst-layer"></div>
+      </section>
+
+      <p id="message" class="message">Place your blocks to bloom!</p>
+
+      <section class="tray-section">
+        <p class="tray-label">YOUR BLOCKS</p>
+        <div id="tray" class="tray" aria-label="Available blocks"></div>
+      </section>
+
+      <aside class="tips"><span>✦</span> Fill a complete row, column, or long diagonal to make it pop!</aside>
+    </main>
+    <div id="game-over" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="game-over-title">
+      <div class="modal-card">
+        <span class="modal-sparkle">✦</span>
+        <p>NO MORE MOVES</p><h1 id="game-over-title">Great bloom!</h1>
+        <div class="final-score"><span>FINAL SCORE</span><strong id="final-score">0</strong></div>
+        <button id="play-again" class="play-button">PLAY AGAIN</button>
+      </div>
+    </div>
+    <script src="game.js"></script>
+  </body>
+</html>
